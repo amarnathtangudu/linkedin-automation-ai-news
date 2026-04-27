@@ -1,0 +1,9 @@
+requests>=2.31.0
+feedparser>=6.0.10
+anthropic>=0.18.0
+python-dotenv>=1.0.0
+linkedin-api>=2.0.3
+pandas>=2.0.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.6
